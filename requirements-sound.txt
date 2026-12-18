@@ -1,0 +1,5 @@
+-r requirements.txt
+# Optional local transcription. Model files are supplied separately.
+faster-whisper>=1.0
+# Optional MDX separation. Supply a compatible local ONNX model.
+onnxruntime

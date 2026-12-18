@@ -1,0 +1,2 @@
+* text=auto eol=lf
+integration/*.patch -text -whitespace

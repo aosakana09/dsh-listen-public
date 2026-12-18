@@ -1,0 +1,50 @@
+{
+  "name": "dsh-listen",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "本地音频分析、转写、原曲歌架与 World 听歌接入",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js",
+    "./world": {
+      "types": "./lib/world.d.ts",
+      "default": "./lib/world.js"
+    }
+  },
+  "files": [
+    "lib",
+    "scripts/*.py",
+    "cordis.patch.yml",
+    "README.md",
+    "requirements.txt",
+    "听歌流程手册.md",
+    "requirements-demucs.txt",
+    "requirements-sound.txt",
+    "integration/*.patch",
+    "integration/*.md",
+    "integration/*.mjs"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check lib/index.js && node --check lib/library.js && node --check lib/client.js && node --check lib/world.js && node --check lib/bootstrap.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aosakana09/dsh-listen-public.git"
+  }
+}

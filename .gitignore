@@ -1,0 +1,33 @@
+# 备份（改前留底，不进仓库）
+.bak-*/
+*.bak-*
+*.bak
+
+# 测试生成物
+tests/artifacts/
+tests/smoke-result.json
+__pycache__/
+*.pyc
+
+# 运行产物 / 日志
+*.log
+node_modules/
+
+.world-lab/
+integration/.lab/
+*.tgz
+
+# 本地配置、缓存和媒体
+.env
+.env.*
+*.pem
+*.key
+*.sqlite*
+*.db
+*.wav
+*.flac
+*.mp3
+*.mp4
+*.lrc
+.venv/
+assets/models/

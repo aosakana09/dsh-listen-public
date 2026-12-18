@@ -1,0 +1,6 @@
+# 独立安装时提供全局工具。接入 World 时只由 World 注册工具。
+- insert:
+    - id: listen
+      name: 'dsh-listen'
+      config:
+        registerTools: true
